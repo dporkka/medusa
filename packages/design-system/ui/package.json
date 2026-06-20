@@ -66,7 +66,7 @@
     "eslint": "^7.32.0",
     "eslint-plugin-storybook": "^0.6.12",
     "jsdom": "^22.1.0",
-    "postcss": "^8.4.38",
+    "postcss": "^8.5.10",
     "prop-types": "^15.8.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
@@ -78,7 +78,7 @@
     "typescript": "^5.1.6",
     "vite": "^5.4.14",
     "vite-plugin-turbosnap": "^1.0.2",
-    "vitest": "^3.0.5"
+    "vitest": "^3.2.6"
   },
   "dependencies": {
     "@dnd-kit/core": "^6.0.0",
